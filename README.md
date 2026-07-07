@@ -7,7 +7,7 @@ simulations — and the infrastructure that makes such modeling reproducible and
 
 - 🔬 **[heArtX](https://heartx.egr.msu.edu/)** — sole architect & lead developer of a cloud platform
   for patient-specific finite-element cardiac simulation on HPC. Overview & docs →
-  **[vahidzrad/heartx](https://github.com/vahidzrad/heartx)**.
+  **[vahidzrad/heartx-platform](https://github.com/vahidzrad/heartx-platform)**.
 - 🧩 Postdoctoral researcher in computational cardiovascular biomechanics, Michigan State University.
 - 📄 Author of 12+ peer-reviewed publications in cardiac mechanics and computational methods.
 
